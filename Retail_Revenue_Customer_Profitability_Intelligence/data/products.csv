@@ -1,0 +1,86 @@
+ProductID,Category,SubCategory,ProductName,ListPrice
+P0001,Electronics,Laptop,Laptop Model 1,306.74
+P0002,Electronics,Laptop,Laptop Model 2,1332.73
+P0003,Electronics,Laptop,Laptop Model 3,608.24
+P0004,Electronics,Laptop,Laptop Model 4,1056.11
+P0005,Electronics,Laptop,Laptop Model 5,673.27
+P0006,Electronics,Smartphone,Smartphone Model 1,562.4
+P0007,Electronics,Smartphone,Smartphone Model 2,670.23
+P0008,Electronics,Smartphone,Smartphone Model 3,1354.14
+P0009,Electronics,Smartphone,Smartphone Model 4,1197.23
+P0010,Electronics,Smartphone,Smartphone Model 5,552.83
+P0011,Electronics,Monitor,Monitor Model 1,1313.24
+P0012,Electronics,Monitor,Monitor Model 2,742.99
+P0013,Electronics,Monitor,Monitor Model 3,210.65
+P0014,Electronics,Monitor,Monitor Model 4,161.61
+P0015,Electronics,Monitor,Monitor Model 5,200.75
+P0016,Electronics,Headphones,Headphones Model 1,1026.79
+P0017,Electronics,Headphones,Headphones Model 2,307.97
+P0018,Electronics,Headphones,Headphones Model 3,858.85
+P0019,Electronics,Headphones,Headphones Model 4,895.94
+P0020,Electronics,Headphones,Headphones Model 5,295.3
+P0021,Electronics,Keyboard,Keyboard Model 1,1136.94
+P0022,Electronics,Keyboard,Keyboard Model 2,962.04
+P0023,Electronics,Keyboard,Keyboard Model 3,374.35
+P0024,Electronics,Keyboard,Keyboard Model 4,1141.57
+P0025,Electronics,Keyboard,Keyboard Model 5,706.74
+P0026,Electronics,Tablet,Tablet Model 1,1114.15
+P0027,Electronics,Tablet,Tablet Model 2,953.77
+P0028,Electronics,Tablet,Tablet Model 3,291.55
+P0029,Electronics,Tablet,Tablet Model 4,174.0
+P0030,Electronics,Tablet,Tablet Model 5,430.25
+P0031,Furniture,Office Chair,Office Chair Model 1,275.33
+P0032,Furniture,Office Chair,Office Chair Model 2,614.28
+P0033,Furniture,Office Chair,Office Chair Model 3,426.8
+P0034,Furniture,Office Chair,Office Chair Model 4,503.59
+P0035,Furniture,Office Chair,Office Chair Model 5,509.56
+P0036,Furniture,Desk,Desk Model 1,281.33
+P0037,Furniture,Desk,Desk Model 2,500.61
+P0038,Furniture,Desk,Desk Model 3,143.94
+P0039,Furniture,Desk,Desk Model 4,546.34
+P0040,Furniture,Desk,Desk Model 5,462.62
+P0041,Furniture,Bookshelf,Bookshelf Model 1,434.9
+P0042,Furniture,Bookshelf,Bookshelf Model 2,449.99
+P0043,Furniture,Bookshelf,Bookshelf Model 3,444.48
+P0044,Furniture,Bookshelf,Bookshelf Model 4,440.96
+P0045,Furniture,Bookshelf,Bookshelf Model 5,527.35
+P0046,Furniture,Filing Cabinet,Filing Cabinet Model 1,236.17
+P0047,Furniture,Filing Cabinet,Filing Cabinet Model 2,444.66
+P0048,Furniture,Filing Cabinet,Filing Cabinet Model 3,465.96
+P0049,Furniture,Filing Cabinet,Filing Cabinet Model 4,259.7
+P0050,Furniture,Filing Cabinet,Filing Cabinet Model 5,188.26
+P0051,Furniture,Conference Table,Conference Table Model 1,121.69
+P0052,Furniture,Conference Table,Conference Table Model 2,125.96
+P0053,Furniture,Conference Table,Conference Table Model 3,237.79
+P0054,Furniture,Conference Table,Conference Table Model 4,177.77
+P0055,Furniture,Conference Table,Conference Table Model 5,134.72
+P0056,Office Supplies,Notebook,Notebook Model 1,85.5
+P0057,Office Supplies,Notebook,Notebook Model 2,52.19
+P0058,Office Supplies,Notebook,Notebook Model 3,42.83
+P0059,Office Supplies,Notebook,Notebook Model 4,97.53
+P0060,Office Supplies,Notebook,Notebook Model 5,93.68
+P0061,Office Supplies,Printer Paper,Printer Paper Model 1,78.68
+P0062,Office Supplies,Printer Paper,Printer Paper Model 2,93.93
+P0063,Office Supplies,Printer Paper,Printer Paper Model 3,82.0
+P0064,Office Supplies,Printer Paper,Printer Paper Model 4,46.81
+P0065,Office Supplies,Printer Paper,Printer Paper Model 5,20.62
+P0066,Office Supplies,Pen Set,Pen Set Model 1,14.46
+P0067,Office Supplies,Pen Set,Pen Set Model 2,56.05
+P0068,Office Supplies,Pen Set,Pen Set Model 3,89.36
+P0069,Office Supplies,Pen Set,Pen Set Model 4,33.08
+P0070,Office Supplies,Pen Set,Pen Set Model 5,58.39
+P0071,Office Supplies,Stapler,Stapler Model 1,11.8
+P0072,Office Supplies,Stapler,Stapler Model 2,54.87
+P0073,Office Supplies,Stapler,Stapler Model 3,67.17
+P0074,Office Supplies,Stapler,Stapler Model 4,73.58
+P0075,Office Supplies,Stapler,Stapler Model 5,67.77
+P0076,Office Supplies,Calculator,Calculator Model 1,50.81
+P0077,Office Supplies,Calculator,Calculator Model 2,8.46
+P0078,Office Supplies,Calculator,Calculator Model 3,79.72
+P0079,Office Supplies,Calculator,Calculator Model 4,51.95
+P0080,Office Supplies,Calculator,Calculator Model 5,26.97
+P0081,Office Supplies,Whiteboard,Whiteboard Model 1,99.55
+P0082,Office Supplies,Whiteboard,Whiteboard Model 2,19.38
+P0083,Office Supplies,Whiteboard,Whiteboard Model 3,80.02
+P0084,Office Supplies,Whiteboard,Whiteboard Model 4,45.7
+P0085,Office Supplies,Whiteboard,Whiteboard Model 5,94.56

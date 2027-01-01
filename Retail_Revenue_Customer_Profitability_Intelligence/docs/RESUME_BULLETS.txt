@@ -1,0 +1,14 @@
+PROJECT: Retail Revenue, Customer & Profitability Intelligence
+Tools: SQL (MySQL), Power BI, Excel, Tableau
+
+- Analyzed 30K+ orders and multi-table retail data using advanced SQL, CTEs,
+  window functions and customer-level analytics to evaluate revenue, profitability,
+  retention and operational performance.
+- Developed a 4-page Power BI decision-support dashboard covering executive KPIs,
+  RFM customer segmentation, cohort retention, product profitability, Pareto
+  contribution and discount/margin analysis.
+- Identified high-value and at-risk customer groups, revenue-versus-profit
+  mismatches and potential margin leakage from discounting and returns.
+- Built Excel validation and scenario-analysis workflows and an executive Tableau
+  story to translate analytical findings into pricing, retention and operational
+  recommendations.
