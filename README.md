@@ -37,3 +37,8 @@ Which categories, customers and pricing decisions drive profit, and where is mar
 - **Power BI:** Executive Overview, Customer Intelligence, Product & Regional Intelligence
 
 ## Dashboard preview
+
+<img width="1171" height="667" alt="image" src="https://github.com/user-attachments/assets/a8e8b4be-e857-44d2-8c52-bbbb9c385b6f" />
+<img width="1150" height="657" alt="image" src="https://github.com/user-attachments/assets/a386ec7b-83a6-4b2a-b52a-42b060e7c9f2" />
+<img width="1155" height="653" alt="image" src="https://github.com/user-attachments/assets/01aaa7e1-abaa-4809-9bfe-a47888a99cf8" />
+
